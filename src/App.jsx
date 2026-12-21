@@ -390,10 +390,9 @@ function ClientView({ localInfo, items, mesa }) {
                   key={pill.id}
                   onClick={() => setActiveCat(pill.id)}
                   className={`px-3.5 py-1.5 rounded-full text-xs font-semibold transition whitespace-nowrap shrink-0 ${
-                    active
-                      ? "bg-[#111827] text-white"
-                      : "bg-gray-100 text-gray-700"
-                  }`}
+  active ? "text-white" : "bg-gray-100 text-gray-700"
+}`}
+style={active ? { backgroundColor: localInfo.accent || "#111827" } : undefined}
                 >
                   {pill.label}
                 </button>

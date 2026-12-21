@@ -20,7 +20,7 @@ import {
 } from "lucide-react";
 import { supabase } from "./supabaseClient";
 
-const LOCAL_SLUG = "dalai-lomo";
+const LOCAL_SLUG = "plan-esencial";
 
 const INITIAL_LOCAL = {
   slug: LOCAL_SLUG,
